@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Use explicit colors to avoid @apply resolution issues in this environment */
+body {
+  background-color: #f7fafc; /* tailwind bg-gray-100 */
+  color: #111827; /* tailwind text-gray-900 */
+}
+
+/* dark mode handling (class 'dark' on html or body) */
+.dark body {
+  background-color: #0f172a; /* tailwind gray-900 */
+  color: #f8fafc; /* tailwind gray-100 */
+}

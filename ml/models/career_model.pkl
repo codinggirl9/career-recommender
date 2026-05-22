@@ -1,0 +1,16 @@
+import pickle
+import numpy as np
+
+# Load model and vectorizer
+with open("ml/models/career_model.pkl", "rb") as f:
+    clf = pickle.load(f)
+
+with open("ml/models/vectorizer.pkl", "rb") as f:
+    vectorizer = pickle.load(f)
+
+def recommend_careers_ml(skills):
+    skill_text = ", ".join(skills)
+    X = vectorizer.transform([skill_text])
+    pred_role = clf.predict(X)[0]
+    proba = np.max(clf.predict_proba(X)) * 100
+    return [pred_role], proba

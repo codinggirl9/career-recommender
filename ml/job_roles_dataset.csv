@@ -1,0 +1,51 @@
+skills,career_role
+Python, Machine Learning, SQL,Data Scientist
+R, Statistics, SQL,Data Scientist
+Python, TensorFlow, PyTorch,Machine Learning Engineer
+Python, Pandas, NumPy,Data Analyst
+Excel, SQL, Tableau,Data Analyst
+Java, Spring, SQL,Backend Developer
+Java, Hibernate, MySQL,Backend Developer
+C#, .NET, SQL,Backend Developer
+HTML, CSS, JavaScript,Frontend Developer
+React, JavaScript, CSS,Frontend Developer
+Angular, TypeScript, HTML,Frontend Developer
+AWS, Docker, Kubernetes,Cloud Engineer
+Azure, Docker, Terraform,Cloud Engineer
+GCP, Kubernetes, CI/CD,Cloud Engineer
+Python, NLP, Deep Learning,Machine Learning Engineer
+Python, Computer Vision, OpenCV,Machine Learning Engineer
+Python, Flask, SQL,Backend Developer
+JavaScript, Node.js, MongoDB,Backend Developer
+Python, Django, PostgreSQL,Backend Developer
+HTML, CSS, Bootstrap,Frontend Developer
+React, Redux, JavaScript,Frontend Developer
+Vue, JavaScript, CSS,Frontend Developer
+AWS, Python, Lambda,Cloud Engineer
+Docker, Kubernetes, CI/CD,DevOps Engineer
+Python, Jenkins, Docker,DevOps Engineer
+Linux, Bash, Monitoring,DevOps Engineer
+Python, SQL, Tableau,Data Analyst
+Python, Pandas, Matplotlib,Data Analyst
+SQL, Power BI, Excel,Data Analyst
+Java, Spring Boot, REST API,Backend Developer
+Python, Django, REST API,Backend Developer
+JavaScript, React, API,Frontend Developer
+HTML, CSS, JavaScript,Frontend Developer
+AWS, Terraform, Ansible,Cloud Engineer
+Python, TensorFlow, Keras,Machine Learning Engineer
+Python, PyTorch, Scikit-learn,Machine Learning Engineer
+Python, NLP, Transformers,Machine Learning Engineer
+Python, OpenCV, Computer Vision,Machine Learning Engineer
+Python, Pandas, Numpy,Data Scientist
+Python, SQL, Statistics,Data Scientist
+Java, Spring, Maven,Backend Developer
+JavaScript, Vue, CSS,Frontend Developer
+React, Next.js, JavaScript,Frontend Developer
+AWS, Docker, CloudFormation,Cloud Engineer
+Python, Docker, Kubernetes,DevOps Engineer
+Linux, Jenkins, Bash,DevOps Engineer
+Python, SQL, Power BI,Data Analyst
+Python, Scikit-learn, Machine Learning,Data Scientist
+Python, Pandas, Matplotlib,Data Scientist
+Python, TensorFlow, Keras,Machine Learning Engineer
